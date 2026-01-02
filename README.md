@@ -11,13 +11,13 @@ Users may require a VPN configured to a Chilean location in order to download th
 The compressed file from the link contains the following elements:
 
 - The full dataset `BBDD_RPC_1998-2019_ID.sav` in SPSS format
-- A Codebook in `pdf` formal containing the original field descriptions (in Spanish).
+- A Codebook in `pdf` format containing the original field descriptions (in Spanish).
 
 ## Pre-processing
 
 The script `preprocess.py` implements the preprocessing stages described in the associated paper.
-It generates a filtered dataset in CSV format corresponding to the data used in our analyses.
-This file is available [in the `data/` folder](data/FilteredData.csv).
+It generates a filtered dataset in `csv` format corresponding to the data used in our analyses.
+This file is available [in the `data/` folder](data/FilteredData.csv) of this repository.
 
 ### Requirements
 
